@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="650.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ProfileMenuController">
+   <children>
+      <Button layoutX="95.0" layoutY="350.0" mnemonicParsing="false" onMouseClicked="#changeAvatar" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Change Avatar" textFill="WHITE">
+         <font>
+            <Font size="22.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="138.0" layoutY="460.0" mnemonicParsing="false" onMouseClicked="#goToSignInMenu" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Log Out" textFill="WHITE">
+         <font>
+            <Font size="22.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="308.0" layoutY="460.0" mnemonicParsing="false" onMouseClicked="#removeAccount" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Remove Account" textFill="WHITE">
+         <font>
+            <Font size="22.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <VBox alignment="CENTER" layoutX="462.0" layoutY="100.0" prefHeight="194.0" prefWidth="228.0" spacing="10.0">
+         <children>
+            <TextField fx:id="newUsername" promptText="New Username:" />
+            <Button mnemonicParsing="false" onMouseClicked="#changeUsername" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Change Username" textFill="WHITE">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></Button>
+            <TextField fx:id="newPassword" promptText="New Password:" />
+            <Button mnemonicParsing="false" onMouseClicked="#changePassword" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Change Password" textFill="WHITE">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></Button>
+         </children>
+      </VBox>
+      <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="30.0" layoutY="30.0" onMouseClicked="#gotToMainMenu" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Images/back.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+   </children>
+</AnchorPane>

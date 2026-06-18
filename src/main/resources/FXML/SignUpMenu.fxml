@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SignUpMenuController">
+    <children>
+        <VBox alignment="CENTER" layoutX="156.0" layoutY="190.0" prefHeight="220.0" prefWidth="288.0" spacing="15.0">
+            <children>
+                <Label text="Enter Your Username:" textFill="WHITE">
+                    <font>
+                        <Font size="22.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="username" alignment="CENTER" promptText="Username" />
+                <Label text="Enter Your Password:" textFill="WHITE">
+                    <font>
+                        <Font size="22.0" />
+                    </font>
+                </Label>
+                <PasswordField fx:id="password" alignment="CENTER" promptText="Password" />
+                <Button mnemonicParsing="false" onMouseClicked="#signUp" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Sign Up" textFill="WHITE">
+                    <font>
+                        <Font size="22.0" />
+                    </font>
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor>
+                </Button>
+            </children>
+        </VBox>
+        <ImageView fitHeight="50.0" fitWidth="50.0" layoutX="61.0" layoutY="42.0" onMouseClicked="#backToSignInMenu">
+            <image>
+                <Image url="@../Images/back.png" />
+            </image>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </ImageView>
+    </children>
+</AnchorPane>

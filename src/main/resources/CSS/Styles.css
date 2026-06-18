@@ -1,0 +1,83 @@
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-family: "Arial";
+}
+.first {
+    -fx-text-fill: gold;
+    -fx-font-size: 16px;
+    -fx-font-family: "Arial";
+}
+.second {
+    -fx-text-fill: silver;
+    -fx-font-size: 16px;
+    -fx-font-family: "Arial";
+}
+.third {
+    -fx-text-fill: #CD7F32;
+    -fx-font-size: 16px;
+    -fx-font-family: "Arial";
+}
+.other {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-family: "Arial";
+}
+
+.label2 {
+    -fx-text-fill: white;
+    -fx-font-size: 50px;
+    -fx-background-color: #4CAF50;
+    -fx-font-family: "Arial";
+}
+.end-button {
+    -fx-text-fill: white;
+    -fx-font-size: 50px;
+    -fx-background-color: #4CAF50;
+    -fx-font-family: "Arial";
+    -fx-cursor: HAND;
+}
+.pause-menu-button {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-background-color: #4CAF50;
+    -fx-font-family: "Arial";
+    -fx-cursor: HAND;
+}
+.hbox-rounded-border {
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 15px;
+    -fx-background-radius: 15px;
+    -fx-padding: 10px;
+}
+
+.frost-effect {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 255, 0.7), 20, 0.5, 0, 0);
+}
+
+.menu-properties {
+    -fx-background-color: #4CAF50;
+}
+
+.combo-box {
+    -fx-font-size: 12px;
+    -fx-text-fill: white;
+    -fx-background-color: #4CAF50;
+    -fx-font-family: Arial;
+}
+
+.combo-box .list-cell {
+    -fx-font-size: 12px;
+    -fx-text-fill: white;
+    -fx-font-family: Arial;
+}
+
+.combo-box .combo-box-popup .list-view {
+    -fx-control-inner-background: #4CAF50;
+}
+
+.combo-box:hover .arrow-button .arrow {
+    -fx-background-color: #4CAF50;
+}
+

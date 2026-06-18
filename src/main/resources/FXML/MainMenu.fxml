@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="650.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.MainMenuController">
+   <children>
+      <Button layoutX="448.0" layoutY="301.0" mnemonicParsing="false" onMouseClicked="#goToProfileMenu" prefHeight="47.0" prefWidth="250.0" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Profile Menu" textFill="WHITE">
+         <font>
+            <Font size="22.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="87.0" layoutY="386.0" mnemonicParsing="false" onMouseClicked="#startNewGame" prefHeight="47.0" prefWidth="265.0" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Start New Game" textFill="WHITE">
+         <font>
+            <Font size="22.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="521.0" layoutY="449.0" mnemonicParsing="false" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Settings" textFill="WHITE" onMouseClicked="#goToSettingMenu">
+         <font>
+            <Font size="22.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="129.0" layoutY="472.0" mnemonicParsing="false" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Continue Game" textFill="WHITE" onMouseClicked="#continueGame">
+         <font>
+            <Font size="22.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="500.0" layoutY="378.0" mnemonicParsing="false" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Score Board" textFill="WHITE" onMouseClicked="#goToScoreBoard">
+         <font>
+            <Font size="22.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="396.0" layoutY="558.0" mnemonicParsing="false" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Exit Game" textFill="WHITE" onMouseClicked="#exitGame">
+         <font>
+            <Font size="18.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+   </children>
+</AnchorPane>

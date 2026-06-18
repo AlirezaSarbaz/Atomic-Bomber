@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.KeyMenuController">
+   <children>
+      <Label fx:id="label1" layoutX="110.0" layoutY="70.0" text="Label" />
+      <Label fx:id="label2" layoutX="345.0" layoutY="70.0" text="Label" />
+      <Label fx:id="label3" layoutX="110.0" layoutY="140.0" text="Label" />
+      <Label fx:id="label4" layoutX="345.0" layoutY="140.0" text="Label" />
+      <Label fx:id="label5" layoutX="110.0" layoutY="210.0" text="Label" />
+      <Label fx:id="label6" layoutX="345.0" layoutY="210.0" text="Label" />
+      <Label fx:id="label7" layoutX="110.0" layoutY="280.0" text="Label" />
+      <Label fx:id="label8" layoutX="345.0" layoutY="280.0" text="Label" />
+      <Label fx:id="label9" layoutX="110.0" layoutY="350.0" text="Label" />
+      <Label fx:id="label10" layoutX="345.0" layoutY="350.0" text="Label" />
+      <Label fx:id="label11" layoutX="110.0" layoutY="420.0" text="Label" />
+      <Label fx:id="label12" layoutX="345.0" layoutY="420.0" text="Label" />
+      <Label fx:id="label13" layoutX="280.0" layoutY="490.0" text="Label" />
+      <HBox layoutX="110.0" layoutY="37.0" prefHeight="100.0" prefWidth="200.0" />
+   </children>
+</AnchorPane>

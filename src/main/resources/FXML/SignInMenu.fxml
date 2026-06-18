@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="480.0" prefWidth="853.5" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SignInMenuController">
+   <children>
+      <VBox alignment="CENTER" layoutX="247.0" layoutY="73.0" prefHeight="290.0" prefWidth="359.0" spacing="12.0">
+         <children>
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="24.0" prefWidth="114.0" styleClass="menu-labels" stylesheets="@../CSS/Styles.css" text="Sing In" textFill="WHITE">
+               <font>
+                  <Font size="14.0" />
+               </font></Label>
+            <Label text="Please Enter Your Username:" textFill="WHITE">
+               <font>
+                  <Font size="14.0" />
+               </font></Label>
+            <TextField fx:id="username" alignment="CENTER" promptText="Username" />
+            <Label alignment="CENTER" prefHeight="35.0" prefWidth="295.0" text="Please Enter Your Password:" textFill="WHITE">
+               <font>
+                  <Font size="14.0" />
+               </font></Label>
+            <PasswordField fx:id="password" alignment="CENTER" prefHeight="10.0" prefWidth="270.0" promptText="Password" />
+            <Button alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onMouseClicked="#signIn" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Sign In" textFill="WHITE" textOverrun="CENTER_ELLIPSIS">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></Button>
+         </children></VBox>
+      <Label alignment="CENTER_RIGHT" layoutX="271.0" layoutY="371.0" prefHeight="36.0" prefWidth="180.0" text="You haven't an account?/" textFill="WHITE">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Button layoutX="451.0" layoutY="371.0" mnemonicParsing="false" onMouseClicked="#signUp" prefHeight="35.0" prefWidth="81.0" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Sign Up" textFill="WHITE">
+         <font>
+            <Font name="Arial" size="16.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Button>
+      <Button layoutX="361.0" layoutY="419.0" mnemonicParsing="false" onMouseClicked="#playAsAGuest" styleClass="menu-properties" stylesheets="@../CSS/Styles.css" text="Play as a guest" textFill="WHITE">
+         <font>
+            <Font name="Arial" size="16.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+   </children>
+</AnchorPane>
